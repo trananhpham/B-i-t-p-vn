@@ -1,0 +1,8 @@
+QuanLyGhiChu
+└─ src
+   ├─ data
+   │   ├─ GhiChu.java
+   │   ├─ SuViecDaQua.java
+   │   ├─ SuKienSapToi.java
+   │   └─ QuanLyGhiChu.java
+   └─ Main.java
